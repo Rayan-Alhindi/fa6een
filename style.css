@@ -14,3 +14,5 @@ a{color:inherit;text-decoration-color:var(--mark);text-decoration-thickness:3px;
 .quiet{color:var(--pencil);font-size:.95rem}
 .lead{background:var(--mark);border-radius:10px;padding:.6rem .9rem;font-weight:600}
 bdi{unicode-bidi:isolate}
+:lang(ar){font-family:"SF Arabic","Geeza Pro","Noto Sans Arabic",sans-serif}
+:lang(en){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
